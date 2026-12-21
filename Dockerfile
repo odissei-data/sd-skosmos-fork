@@ -1,4 +1,4 @@
-FROM library/php:8.2.35-apache-bookworm@sha256:5714c8607608e50d880a5f222fab556edecd4a11b9c50c81fce1c7932c1cf604
+FROM library/php:8.3.38-apache-bookworm@sha256:3ffa42fa962c85f68e8d2f9f9cef71cd17f899ccd19262b54ac034141f9ecb74
 
 # set skosmos release version and download link
 ARG version=v3.4
